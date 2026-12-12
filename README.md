@@ -17,6 +17,7 @@ Battery systems engineer working on lithium-ion ageing, degradation diagnostics 
 | [capacity-fade-analysis](https://github.com/aashakhan13EV/capacity-fade-analysis) | Cleaning cycler data, fade model fit and end-of-life prediction |
 | [ica-dva-degradation-modes](https://github.com/aashakhan13EV/ica-dva-degradation-modes) | Lithium loss and electrode losses recovered from a slow charge curve, with ICA and DVA |
 | [inverter-digital-control](https://github.com/aashakhan13EV/inverter-digital-control) | Software-in-the-loop test of a 10 kVA inverter controller: ADC resolution, delay and load-step acceptance limits |
+| [drive-cycle-battery-ageing](https://github.com/aashakhan13EV/drive-cycle-battery-ageing) | Capacity loss under different EV drive cycles, compared at equal distance with one stress-factor model |
 | [fast-charge-thermal-model](https://github.com/aashakhan13EV/fast-charge-thermal-model) | Cell temperature during CC-CV charging |
 
 ## Skills
